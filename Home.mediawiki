@@ -9,7 +9,7 @@ HTML 5  InfoComposer's purpose is to enable dynamic rendering and editing of inf
 == How To Use ==
 To use HTML5 InfoComposer you will need to include the 2 files (composer.js and composer.css) in your page.
 
-These files are location at: https://svn.ecologylab.net/ecologylabSemanticsJavaScript/trunk/infoComposerLite/release
+These files are location at: https://github.com/ecologylab/ecologylabSemanticsJavaScript/tree/master/infoComposerLite/release
 
 To build the visual composition object call the function createCompositionVisual(compositionJSON) which takes one parameter, the information composition as a JSON object. This function will return an HTML div object which you can then append into the body of your page.
 
@@ -26,4 +26,4 @@ document.body.appendChild(compositionVisual );
 
 This code calls createCompositionVisual with a JSON composition object. At the moment your web application is responsible for providing this object. The constructed compositionVisual HTML object can then be appended anywhere into your page.
  
-A complete example can be found at: https://svn.ecologylab.net/ecologylabSemanticsJavaScript/trunk/infoComposerLite/release/infoComposerTest
+A complete example can be found at: https://github.com/ecologylab/ecologylabSemanticsJavaScript/tree/master/infoComposerLite/release/infoComposerTest
