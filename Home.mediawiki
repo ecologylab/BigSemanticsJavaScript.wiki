@@ -25,5 +25,5 @@ document.body.appendChild(compositionVisual );
 ```
 
 This code calls createCompositionVisual with a JSON composition object. At the moment your web application is responsible for providing this object. The constructed compositionVisual HTML object can then be appended anywhere into your page.
- 
+
 A complete example can be found at: https://github.com/ecologylab/ecologylabSemanticsJavaScript/tree/master/infoComposerLite/release/infoComposerTest
