@@ -4,7 +4,7 @@ Using BigSemantics for your very own web application is simple. We provide three
 
 We provide a set of JavaScript functions as a library to help developers work with the service through regular function calls. The library also help prepare extracted metadata for presentation, by recursively binding metadata with meta-metadata which contains presentation semantics. We also provide another JavaScript library to render extracted metadata with a default interface consisted of styled HTML5 elements. The same libraries have been used to implement the [[Metadata-In-Context-Expander-(MICE)|Metadata In-Context Expander (MICE)]]  that supports presenting and exploring metadata without leaving the page.
 
-You will need to [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Check out code and set up development environment | set up a development environment].
+You will need to [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment set up a development environment].
 
 See  [https://github.com/ecologylab/BigSemantics/wiki/Developing-a-Web-Application-using-Big-Semantics Developing a Web Application using Big Semantics] for tutorials and API's.
 
