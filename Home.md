@@ -1,4 +1,4 @@
-===Develop HTML5 Web Applications with BigSemantics===
+##Develop HTML5 Web Applications with BigSemantics##
 
 Using BigSemantics for your very own web application is simple. We provide three options for obtaining and displaying semantic information from our REST style BigSemantics Web Service, depending on your needs..
 
