@@ -7,9 +7,9 @@ We provide a set of JavaScript functions as a library to help developers work wi
 
 See  [https://github.com/ecologylab/BigSemantics/wiki/Developing-a-Web-Application-using-Big-Semantics Developing a Web Application using Big Semantics] for tutorials and API's.
 
-##[Incorporate MICE Incorporating-MICE]
+===[Incorporating-MICE Incorporate MICE]===
 
-[https://github.com/ecologylab/BigSemantics/wiki BigSemantics Home]
+===[https://github.com/ecologylab/BigSemantics/wiki BigSemantics Home]===
 
 ===Service Demo===
 
