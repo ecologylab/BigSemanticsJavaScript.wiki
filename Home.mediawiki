@@ -1,4 +1,4 @@
-You will need to [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment](Check out code and set up development environment | set up a development environment).
+You will need to [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Check out code and set up development environment | set up a development environment].
 ##Develop HTML5 Web Applications with BigSemantics##
 
 Using BigSemantics for your very own web application is simple. We provide three options for obtaining and displaying semantic information from our REST style BigSemantics Web Service, depending on your needs..
@@ -7,10 +7,11 @@ We provide a set of JavaScript functions as a library to help developers work wi
 
 See  [https://github.com/ecologylab/BigSemantics/wiki/Developing-a-Web-Application-using-Big-Semantics Developing a Web Application using Big Semantics] for tutorials and API's.
 
-##[Incorporate MICE](Incorporating-MICE)
-##[BigSemantics Home](https://github.com/ecologylab/BigSemantics/wiki)
+##[Incorporate MICE Incorporating-MICE]
 
-## Service Demo
+[https://github.com/ecologylab/BigSemantics/wiki BigSemantics Home]
+
+===Service Demo===
 
 ### Get Metadata
 `var SEMANTIC_SERVICE_URL = "http://ecology-service.cse.tamu.edu/BigSemanticsService/";`
