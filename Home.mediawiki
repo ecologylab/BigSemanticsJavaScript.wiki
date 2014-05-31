@@ -6,8 +6,7 @@ We provide a set of JavaScript functions as a library to help developers work wi
 
 You will need to [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment set up a development environment].
 
-See  [https://github.com/ecologylab/BigSemantics/wiki/Developing-a-Web-Application-using-Big-Semantics Developing a Web Application using Big Semantics] for tutorials and API's.
-
+See  [HTML5 Application Tutorial| our HTML5 Application Tutorial] for  the basic on setting up your HTML5 application.
 ===[/ecologylab/BigSemanticsJavaScript/wiki/Incorporating-MICE Incorporate MICE]===
 
 ===[https://github.com/ecologylab/BigSemantics/wiki BigSemantics Home]===
