@@ -10,6 +10,7 @@ See  our [[HTML5-Application-Tutorial]] for  the basics on setting up your HTML5
 
 ===[/ecologylab/BigSemanticsJavaScript/wiki/Incorporating-MICE Incorporate MICE]===
 
+See [[Metadata-In-Context-Expander-(MICE):For Developers]] for details on how to include the Metadata In-Context Expander (MICE) to your HTML5 application.
 ===[https://github.com/ecologylab/BigSemantics/wiki BigSemantics Home]===
 
 ===Service Demo===
