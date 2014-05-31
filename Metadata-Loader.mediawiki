@@ -22,13 +22,13 @@ MetadataLoader.render() accepts four or five parameters:
 
 ===Loading Metadata and Meta-Metadata===
 
-&raquo; **SEMANTIC_SERVICE_URL**
+;SEMANTIC_SERVICE_URL
 
-The base URL to the BigSemantics web service. By default, this points to the service hosted at the Interface Ecology Lab. Alternatively, you can check out the BigSemanticsService project, host your own instance of the service, and points this variable to it so that the library can use it.
+*The base URL to the BigSemantics web service. By default, this points to the service hosted at the Interface Ecology Lab. Alternatively, you can check out the BigSemanticsService project, host your own instance of the service, and points this variable to it so that the library can use it.
 
-&raquo; MetadataLoader.**getMetadata**(*url*, *callback*)
+;MetadataLoader.getMetadata(url, callback)
 
-Extracts metadata for the given URL from the service, and call the callback function when it is ready. The passed in callback function should accept one parameter which is the extracted metadata, as an object.
+*Extracts metadata for the given URL from the service, and call the callback function when it is ready. The passed in callback function should accept one parameter which is the extracted metadata, as an object.
 
 The extracted metadata objects are also called "documents". All extracted metadata objects will be placed in a document collection.
 
