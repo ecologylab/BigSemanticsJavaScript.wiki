@@ -15,7 +15,8 @@ See [[Metadata In Context Expander (MICE)#For Developers | MICE for Developers]]
 
 ===Service Demo===
 
-### Get Metadata
+====Get Metadata====
+<code>
 `var SEMANTIC_SERVICE_URL = "http://ecology-service.cse.tamu.edu/BigSemanticsService/";`
 
 `function getMetadata(url)`
@@ -30,3 +31,4 @@ See [[Metadata In Context Expander (MICE)#For Developers | MICE for Developers]]
 `{`
 `console.log(rawMetadata);`
 `}`
+</code>
