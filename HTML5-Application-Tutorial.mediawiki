@@ -5,7 +5,8 @@ BigSemantics helps web developers to conveniently present and operate on semanti
 3. A [https://github.com/ecologylab/BigSemanticsJavaScript/blob/master/interactiveSemantics/mice.js JavaScript library] that provides a default set of UI elements for rendering and exploring metadata in a web page. The same UI elements have been used to implement the [https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE) Metadata In-Context Expander (MICE)], with which users can expand metadata to see further linked information.
 
 For an example web application, see [https://github.com/ecologylab/BigSemanticsJavaScript/blob/master/interactiveSemantics/testLocal.html   testLocal.html]
-###Setting up BigSemantics Service
+
+===Setting up BigSemantics Service===
 
 Before you can obtain metadata from web pages, you must [https://github.com/ecologylab/BigSemanticsService/wiki/Setting-up-BigSemanticsService set up BigSemantics Service.]
 
