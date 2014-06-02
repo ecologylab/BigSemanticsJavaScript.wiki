@@ -7,7 +7,7 @@ BigSemantics helps web developers to conveniently present and operate on semanti
 For an example web application, see [testLocal.html](https://github.com/ecologylab/BigSemanticsJavaScript/blob/master/interactiveSemantics/testLocal.html)
 ###Setting up BigSemantics Service
 
-Before you can obtain metadata from web pages, you must [set up BigSemantics Service.](https://github.com/ecologylab/BigSemantics/wiki/Setting-up-BigSemantics-Service) 
+Before you can obtain metadata from web pages, you must [set up BigSemantics Service.](https://github.com/ecologylab/BigSemanticsService/wiki/Setting-up-BigSemanticsService) 
 ###Displaying Metadata in a Pre-made Interface (MICE)
 
 To easily display metadata, use MICE. Consult the [MICE](https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-%28MICE%29) documentation and tutorial. Be sure to have already set up BigSemantics Service.
