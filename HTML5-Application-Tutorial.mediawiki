@@ -75,7 +75,7 @@ The CSS files define basic styles for the rendering. The S.IM.PL related scripts
 
 If you will use your own interface to present metadata (instead of using the MICE interface), you don't have to include **metadataRenderer.css** and **mice.js**.
 
-### Metadata Rendering
+===Metadata Rendering===
 
 The next step is to actually add metadata renderings to the page.
 
