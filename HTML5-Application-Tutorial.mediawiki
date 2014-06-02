@@ -1,8 +1,11 @@
 BigSemantics helps web developers to conveniently present and operate on semantic information in web applications. To use it in your application, you will interact with three components:
 
 1. A [https://github.com/ecologylab/BigSemantics/wiki/Use-BigSemantics-Service REST style web service] that provides a convenient way to get metadata for a web page.
+
 2. A [https://github.com/ecologylab/BigSemanticsJavaScript/blob/master/interactiveSemantics/debi.js JavaScript library]that allows you to use the service through regular function calls and prepare metadata for presentation.
+
 3. A [https://github.com/ecologylab/BigSemanticsJavaScript/blob/master/interactiveSemantics/mice.js JavaScript library] that provides a default set of UI elements for rendering and exploring metadata in a web page. The same UI elements have been used to implement the [https://github.com/ecologylab/BigSemantics/wiki/Metadata-In-Context-Expander-(MICE) Metadata In-Context Expander (MICE)], with which users can expand metadata to see further linked information.
+
 
 For an example web application, see [https://github.com/ecologylab/BigSemanticsJavaScript/blob/master/interactiveSemantics/testLocal.html   testLocal.html]
 
