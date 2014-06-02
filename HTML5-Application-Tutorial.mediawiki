@@ -97,5 +97,5 @@ Also, after this newly added div, add some JavaScript code to initialize the ren
 
 Now, if you navigate to http://localhost:8000, you should be able to see some metadata renderings! You can also expand fields to see further linked information.
 
-This example shows presenting metadata in web pages using the default Metadata In-Context Expander (MICE) interface. The MICE interface looks for containers with the **metadataRendering** class, and replaces anchors inside containers to expandable presentations using metadata extracted from the anchored page.
+This example shows presenting metadata in web pages using the default Metadata In-Context Expander (MICE) interface. The MICE interface looks for containers with the ''metadataRendering'' class, and replaces anchors inside containers to expandable presentations using metadata extracted from the anchored page.
 
