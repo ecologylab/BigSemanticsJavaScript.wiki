@@ -111,9 +111,9 @@ To give MICE a target URL and render the In-Context Expander with the metadata, 
 * Metadata to render. Use ''null'' if metadata is not already cached
 * The ''renderer'' to use for constructing the metadata visual
 * additional ''options'' e.g.
-* ''requestMD'', true if the function should request metadata from service, else false
-* ''reloadMD'', true if the metadata should be extracted afresh vs being pulled from the cache (if possible), else false 
-* ''isRoot'', is this the root metadata for the rendering (currently used for removing existing children)
+  * ''requestMD'', true if the function should request metadata from service, else false
+  * ''reloadMD'', true if the metadata should be extracted afresh vs being pulled from the cache (if possible), else false 
+  * ''isRoot'', is this the root metadata for the rendering (currently used for removing existing children)
 
 Your javascript code to use MICE will look something like this:
 ```javascript
