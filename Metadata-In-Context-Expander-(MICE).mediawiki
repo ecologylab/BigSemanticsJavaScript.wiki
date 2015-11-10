@@ -105,15 +105,25 @@ MICE.initialize() searches for all metadataRendering's and builds a MICE table f
 
 ===Using MICE===
 
-To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call to the MICE in your javascript code. The ''addMetadataDisplay'' function takes three arguments: 
+To give MICE a target URL and render the In-Context Expander with the metadata, you need to include a single call to the MICE in your javascript code. The ''addMetadataDisplay'' function takes five arguments: 
 * The ''div'' object where you want to render MICE
 * The target URL (a string) to pull metadata from
-* A boolean of whether or not the metadata is root metadata. This is true for your div, but false when nested calls are made from within MICE to recursively expand metadata when the user dynamically explores.
+* Metadata to render. Use ''null'' if metadata is not already cached
+* The ''renderer'' to use for constructing the metadata visual
+* additional ''options'' e.g.
+* ''requestMD'', true if the function should request metadata from service, else false
+* ''reloadMD'', true if the metadata should be extracted afresh vs being pulled from the cache (if possible), else false 
+* ''isRoot'', is this the root metadata for the rendering (currently used for removing existing children)
 
 Your javascript code to use MICE will look something like this:
 ```javascript
   var url = http://www.amazon.com/Discovery-Daft-Punk/dp/B000059MEK/ref=sr_1_1?s=music&ie=UTF8&qid=1365793732;
   var content = document.getElementById("myMice");
 
-  MICE.addMetadataDisplay(content, url, true);
+  MICE.addMetadataDisplay(content, url, null, MICE.render, null);
+```
+
+For Twitter, use TwitterRenderer:
+```
+  TwitterRenderer.addMetadataDisplay(content, url, null, TwitterRenderer.render, null);
 ```
