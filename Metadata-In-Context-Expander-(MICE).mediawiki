@@ -120,7 +120,7 @@ Your javascript code to use MICE will look something like this:
   var url = http://www.amazon.com/Discovery-Daft-Punk/dp/B000059MEK/ref=sr_1_1?s=music&ie=UTF8&qid=1365793732;
   var content = document.getElementById("myMice");
 
-  MICE.addMetadataDisplay(content, url, null, MICE.render, null);
+  RendererBase.addMetadataDisplay(content, url, null, MICE.render, null);
 ```
 
 For Twitter, use TwitterRenderer:
